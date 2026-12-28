@@ -5,7 +5,7 @@ const PORT = process.env.PORT || 3000;
 app.get('/', (req, res) => {
   res.status(200).json({
     status: 'ok',
-    message: 'Hello World from Jenkins CI/CD!.'
+    message: 'Hello World from Jenkins CI/CD (1).'
   });
 });
 
