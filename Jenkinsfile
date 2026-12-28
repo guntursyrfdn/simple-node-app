@@ -3,6 +3,6 @@
 deployAppPipeline(
     dockerHubUser: 'guntursyrfdn',
     imageName: 'simple-node-app',
-    stagingServer: '16.179.119.53', // Ganti dengan Private IP VM Staging
-    prodServer: '16.179.59.120'     // Ganti dengan Private IP VM Production
+    stagingServer: '172.31.47.229', // Ganti dengan Private IP VM Staging
+    prodServer: '172.31.47.101'     // Ganti dengan Private IP VM Production
 )
